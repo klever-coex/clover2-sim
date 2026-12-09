@@ -101,14 +101,111 @@
     </spherical_coordinates>
 
     <include>
-      <uri>model://aruco_plane</uri>
-      <name>aruco_plane</name>
-      <pose>-1.7 -1.7 -0.02 0 0 0</pose>
-    </include>
-    <include>
       <uri>model://football_map</uri>
       <name>football_map</name>
-      <pose>0 0 -0.095 1.57079632 0 0</pose>
+      <pose>0 0 -0.107 1.57079632 0 0</pose>
+    </include>
+    <include>
+      <uri>model://inventory_aruco_grid</uri>
+      <name>inventory_aruco_grid</name>
+      <pose>0 0 0 0 0 0</pose>
+    </include>
+    <light name="inventory_fill_south" type="directional">
+      <pose>0 0 6 0 0 0</pose>
+      <cast_shadows>false</cast_shadows>
+      <intensity>0.85</intensity>
+      <direction>0 -0.98 -0.18</direction>
+      <diffuse>1 1 1 1</diffuse>
+      <specular>0 0 0 1</specular>
+    </light>
+    <light name="inventory_fill_north" type="directional">
+      <pose>0 0 6 0 0 0</pose>
+      <cast_shadows>false</cast_shadows>
+      <intensity>0.85</intensity>
+      <direction>0 0.98 -0.18</direction>
+      <diffuse>1 1 1 1</diffuse>
+      <specular>0 0 0 1</specular>
+    </light>
+    <!-- Racks A-D with items on their shelves; names encode rack, level and slot. -->
+    <include>
+      <uri>model://inventory_rack</uri>
+      <name>rack_A</name>
+      <pose>-1.000000 -2.800000 0.000000 0 0 3.141592654</pose>
+    </include>
+    <include>
+      <uri>model://inventory_box_arduino</uri>
+      <name>A_level1_slot2</name>
+      <pose>-1.000000 -2.610000 1.000000 0 0 3.141592654</pose>
+    </include>
+    <include>
+      <uri>model://inventory_arduino</uri>
+      <name>A_level2_slot1</name>
+      <pose>-0.520000 -2.610000 1.750000 0 0 3.141592654</pose>
+    </include>
+    <include>
+      <uri>model://inventory_duck</uri>
+      <name>A_level2_slot2</name>
+      <pose>-1.000000 -2.610000 1.750000 0 0 3.141592654</pose>
+    </include>
+    <include>
+      <uri>model://inventory_pi</uri>
+      <name>A_level2_slot3</name>
+      <pose>-1.480000 -2.610000 1.750000 0 0 3.141592654</pose>
+    </include>
+    <include>
+      <uri>model://inventory_rack</uri>
+      <name>rack_B</name>
+      <pose>2.000000 -2.800000 0.000000 0 0 3.141592654</pose>
+    </include>
+    <include>
+      <uri>model://inventory_box_pi</uri>
+      <name>B_level2_slot2</name>
+      <pose>2.000000 -2.610000 1.750000 0 0 3.141592654</pose>
+    </include>
+    <include>
+      <uri>model://inventory_arduino</uri>
+      <name>B_level3_slot1</name>
+      <pose>2.480000 -2.610000 2.500000 0 0 3.141592654</pose>
+    </include>
+    <include>
+      <uri>model://inventory_duck</uri>
+      <name>B_level3_slot3</name>
+      <pose>1.520000 -2.610000 2.500000 0 0 3.141592654</pose>
+    </include>
+    <include>
+      <uri>model://inventory_rack</uri>
+      <name>rack_C</name>
+      <pose>2.000000 3.800000 0.000000 0 0 0.000000000</pose>
+    </include>
+    <include>
+      <uri>model://inventory_pi</uri>
+      <name>C_level1_slot1</name>
+      <pose>1.520000 3.610000 1.000000 0 0 0.000000000</pose>
+    </include>
+    <include>
+      <uri>model://inventory_duck</uri>
+      <name>C_level1_slot3</name>
+      <pose>2.480000 3.610000 1.000000 0 0 0.000000000</pose>
+    </include>
+    <include>
+      <uri>model://inventory_box_duck</uri>
+      <name>C_level3_slot2</name>
+      <pose>2.000000 3.610000 2.500000 0 0 0.000000000</pose>
+    </include>
+    <include>
+      <uri>model://inventory_rack</uri>
+      <name>rack_D</name>
+      <pose>-1.000000 3.800000 0.000000 0 0 0.000000000</pose>
+    </include>
+    <include>
+      <uri>model://inventory_pi</uri>
+      <name>D_level1_slot2</name>
+      <pose>-1.000000 3.610000 1.000000 0 0 0.000000000</pose>
+    </include>
+    <include>
+      <uri>model://inventory_box_arduino</uri>
+      <name>D_level2_slot2</name>
+      <pose>-1.000000 3.610000 1.750000 0 0 0.000000000</pose>
     </include>
   </world>
 </sdf>

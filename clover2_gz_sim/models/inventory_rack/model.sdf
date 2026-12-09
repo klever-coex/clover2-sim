@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.9">
+  <model name="inventory_rack">
+    <static>true</static>
+    <link name="body">
+      <visual name="appearance">
+        <pose>0 0 0 1.57079632679 0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://inventory_rack/inventory_rack.glb</uri>
+          </mesh>
+        </geometry>
+      </visual>
+      <collision name="post_0_0">
+        <pose>-0.725 -0.35 1.5 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.05 0.05 3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="post_0_1">
+        <pose>-0.725 0.35 1.5 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.05 0.05 3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="post_1_0">
+        <pose>0.725 -0.35 1.5 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.05 0.05 3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="post_1_1">
+        <pose>0.725 0.35 1.5 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.05 0.05 3</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="deck_1">
+        <pose>0 0 0.982 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.486 0.736 0.036</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="rail_1_0">
+        <pose>0 -0.335 0.945 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.46 0.032 0.038</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="rail_1_1">
+        <pose>0 0.335 0.945 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.46 0.032 0.038</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="deck_2">
+        <pose>0 0 1.732 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.486 0.736 0.036</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="rail_2_0">
+        <pose>0 -0.335 1.695 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.46 0.032 0.038</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="rail_2_1">
+        <pose>0 0.335 1.695 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.46 0.032 0.038</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="deck_3">
+        <pose>0 0 2.482 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.486 0.736 0.036</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="rail_3_0">
+        <pose>0 -0.335 2.445 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.46 0.032 0.038</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="rail_3_1">
+        <pose>0 0.335 2.445 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.46 0.032 0.038</size>
+          </box>
+        </geometry>
+      </collision>
+    </link>
+  </model>
+</sdf>

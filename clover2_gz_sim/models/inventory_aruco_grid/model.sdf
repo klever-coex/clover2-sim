@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<sdf version="1.9">
+  <model name="inventory_aruco_grid">
+    <static>true</static>
+
+    <!-- Marker poses are mirrored in clover2_map/map/simulation.yaml; keep them in sync. -->
+    <link name="field">
+      <visual name="black">
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <mesh>
+            <uri>model://inventory_aruco_grid/field_black.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.012 0.012 0.012 1</diffuse>
+          <ambient>0.012 0.012 0.012 1</ambient>
+          <specular>0 0 0 1</specular>
+        </material>
+      </visual>
+      <visual name="white">
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <mesh>
+            <uri>model://inventory_aruco_grid/field_white.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>1 1 1 1</diffuse>
+          <ambient>1 1 1 1</ambient>
+          <specular>0 0 0 1</specular>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

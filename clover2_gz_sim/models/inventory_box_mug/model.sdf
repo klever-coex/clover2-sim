@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
 <sdf version="1.9">
-  <model name="inventory_box_arduino">
+  <model name="inventory_box_mug">
     <static>true</static>
     <link name="body">
       <visual name="appearance">
         <pose>0 0 0 1.57079632679 0 0</pose>
         <geometry>
           <mesh>
-            <uri>model://inventory_box_arduino/inventory_box_arduino.glb</uri>
+            <uri>model://inventory_box_mug/inventory_box_mug.glb</uri>
           </mesh>
         </geometry>
       </visual>

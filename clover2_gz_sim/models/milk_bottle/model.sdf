@@ -8,33 +8,34 @@
         <geometry>
           <mesh>
             <uri>model://milk_bottle/milk_bottle.glb</uri>
+            <scale>1.45 1.45 1.45</scale>
           </mesh>
         </geometry>
       </visual>
       <collision name="bottle">
-        <pose>0 0 0.0675 0 0 0</pose>
+        <pose>0 0 0.097875 0 0 0</pose>
         <geometry>
           <cylinder>
-            <radius>0.039</radius>
-            <length>0.135</length>
+            <radius>0.05655</radius>
+            <length>0.19575</length>
           </cylinder>
         </geometry>
       </collision>
       <collision name="shoulder">
-        <pose>0 0 0.1505 0 0 0</pose>
+        <pose>0 0 0.218225 0 0 0</pose>
         <geometry>
           <cylinder>
-            <radius>0.031</radius>
-            <length>0.031</length>
+            <radius>0.04495</radius>
+            <length>0.04495</length>
           </cylinder>
         </geometry>
       </collision>
       <collision name="neck">
-        <pose>0 0 0.1865 0 0 0</pose>
+        <pose>0 0 0.270425 0 0 0</pose>
         <geometry>
           <cylinder>
-            <radius>0.0218</radius>
-            <length>0.041</length>
+            <radius>0.03161</radius>
+            <length>0.05945</length>
           </cylinder>
         </geometry>
       </collision>

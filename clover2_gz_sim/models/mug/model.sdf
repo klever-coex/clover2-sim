@@ -8,23 +8,24 @@
         <geometry>
           <mesh>
             <uri>model://mug/mug.glb</uri>
+            <scale>2.3 2.3 2.3</scale>
           </mesh>
         </geometry>
       </visual>
       <collision name="cup">
-        <pose>0 0 0.047 0 0 0</pose>
+        <pose>0 0 0.1081 0 0 0</pose>
         <geometry>
           <cylinder>
-            <radius>0.041</radius>
-            <length>0.094</length>
+            <radius>0.0943</radius>
+            <length>0.2162</length>
           </cylinder>
         </geometry>
       </collision>
       <collision name="handle">
-        <pose>0.061 0 0.056 0 0 0</pose>
+        <pose>0.1403 0 0.1288 0 0 0</pose>
         <geometry>
           <box>
-            <size>0.019 0.014 0.048</size>
+            <size>0.0437 0.0322 0.1104</size>
           </box>
         </geometry>
       </collision>

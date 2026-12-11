@@ -8,40 +8,41 @@
         <geometry>
           <mesh>
             <uri>model://kettle/kettle.glb</uri>
+            <scale>1.4 1.4 1.4</scale>
           </mesh>
         </geometry>
       </visual>
       <collision name="body">
-        <pose>0 0 0.090 0 0 0</pose>
+        <pose>0 0 0.126 0 0 0</pose>
         <geometry>
           <cylinder>
-            <radius>0.076</radius>
-            <length>0.18</length>
+            <radius>0.1064</radius>
+            <length>0.252</length>
           </cylinder>
         </geometry>
       </collision>
       <collision name="lid">
-        <pose>0 0 0.193 0 0 0</pose>
+        <pose>0 0 0.2702 0 0 0</pose>
         <geometry>
           <cylinder>
-            <radius>0.016</radius>
-            <length>0.029</length>
+            <radius>0.0224</radius>
+            <length>0.0406</length>
           </cylinder>
         </geometry>
       </collision>
       <collision name="handle">
-        <pose>0.105 0 0.099 0 0 0</pose>
+        <pose>0.147 0 0.1386 0 0 0</pose>
         <geometry>
           <box>
-            <size>0.020 0.023 0.111</size>
+            <size>0.028 0.0322 0.1554</size>
           </box>
         </geometry>
       </collision>
       <collision name="spout">
-        <pose>-0.085 0 0.163 0 -0.55 0</pose>
+        <pose>-0.119 0 0.2282 0 -0.55 0</pose>
         <geometry>
           <box>
-            <size>0.025 0.033 0.045</size>
+            <size>0.035 0.0462 0.063</size>
           </box>
         </geometry>
       </collision>

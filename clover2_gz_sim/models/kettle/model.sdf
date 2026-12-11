@@ -1,0 +1,50 @@
+<?xml version="1.0" ?>
+<sdf version="1.9">
+  <model name="kettle">
+    <static>true</static>
+    <link name="body">
+      <visual name="appearance">
+        <pose>0 0 0 1.57079632679 0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://kettle/kettle.glb</uri>
+          </mesh>
+        </geometry>
+      </visual>
+      <collision name="body">
+        <pose>0 0 0.090 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.076</radius>
+            <length>0.18</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="lid">
+        <pose>0 0 0.193 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.016</radius>
+            <length>0.029</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="handle">
+        <pose>0.105 0 0.099 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.020 0.023 0.111</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="spout">
+        <pose>-0.085 0 0.163 0 -0.55 0</pose>
+        <geometry>
+          <box>
+            <size>0.025 0.033 0.045</size>
+          </box>
+        </geometry>
+      </collision>
+    </link>
+  </model>
+</sdf>

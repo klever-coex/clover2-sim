@@ -1,0 +1,55 @@
+<sdf version="1.9">
+  <model name="klever_5">
+    <static>true</static>
+    <link name="body">
+      <visual name="klever">
+        <pose>0 0 0 1.57079632679 0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://klever_5/klever_5.glb</uri>
+          </mesh>
+        </geometry>
+      </visual>
+      <collision name="body_collision">
+        <pose>0.00000010 0.00000000 0.10750426 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.3280731 0.3283458 0.2147339</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="rotor_2_collision">
+        <pose>0.06278800 0.07676900 0.16550416 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.091603 0.1050184 0.008542</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="rotor_0_collision">
+        <pose>0.06278800 -0.07723100 0.16550416 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.091603 0.1050184 0.008542</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="rotor_1_collision">
+        <pose>-0.09121200 0.07676900 0.16550416 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.091603 0.1050184 0.008542</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="rotor_3_collision">
+        <pose>-0.09121200 -0.07723100 0.16550416 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.091603 0.1050184 0.008542</size>
+          </box>
+        </geometry>
+      </collision>
+    </link>
+  </model>
+</sdf>

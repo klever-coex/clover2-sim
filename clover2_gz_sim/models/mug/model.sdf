@@ -1,0 +1,33 @@
+<?xml version="1.0" ?>
+<sdf version="1.9">
+  <model name="mug">
+    <static>true</static>
+    <link name="body">
+      <visual name="appearance">
+        <pose>0 0 0 1.57079632679 0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://mug/mug.glb</uri>
+          </mesh>
+        </geometry>
+      </visual>
+      <collision name="cup">
+        <pose>0 0 0.047 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.041</radius>
+            <length>0.094</length>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name="handle">
+        <pose>0.061 0 0.056 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.019 0.014 0.048</size>
+          </box>
+        </geometry>
+      </collision>
+    </link>
+  </model>
+</sdf>

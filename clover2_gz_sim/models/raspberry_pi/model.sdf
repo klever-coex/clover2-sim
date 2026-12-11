@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.9">
+  <model name="raspberry_pi">
+    <static>true</static>
+    <link name="body">
+      <visual name="appearance">
+        <pose>0 0 0 1.57079632679 0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://raspberry_pi/raspberry_pi.glb</uri>
+          </mesh>
+        </geometry>
+      </visual>
+      <collision name="board">
+        <pose>0 -0.02 0.143 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.337 0.078 0.216</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name="stand">
+        <pose>0 0.016 0.028 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.242 0.145 0.056</size>
+          </box>
+        </geometry>
+      </collision>
+    </link>
+  </model>
+</sdf>

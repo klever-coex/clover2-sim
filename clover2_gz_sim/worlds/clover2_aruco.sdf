@@ -1,35 +1,17 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version='1.0' encoding='utf-8'?>
 <sdf version="1.9">
   <world name="clover2_aruco">
 
   <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics" />
-  <plugin
-            filename="gz-sim-user-commands-system"
-            name="gz::sim::systems::UserCommands"
-        />
-  <plugin
-            filename="gz-sim-scene-broadcaster-system"
-            name="gz::sim::systems::SceneBroadcaster"
-        />
+  <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands" />
+  <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster" />
   <plugin filename="gz-sim-contact-system" name="gz::sim::systems::Contact" />
   <plugin filename="gz-sim-imu-system" name="gz::sim::systems::Imu" />
-  <plugin
-            filename="gz-sim-air-pressure-system"
-            name="gz::sim::systems::AirPressure"
-        />
-  <plugin
-            filename="gz-sim-air-speed-system"
-            name="gz::sim::systems::AirSpeed"
-        />
-  <plugin
-            filename="gz-sim-apply-link-wrench-system"
-            name="gz::sim::systems::ApplyLinkWrench"
-        />
+  <plugin filename="gz-sim-air-pressure-system" name="gz::sim::systems::AirPressure" />
+  <plugin filename="gz-sim-air-speed-system" name="gz::sim::systems::AirSpeed" />
+  <plugin filename="gz-sim-apply-link-wrench-system" name="gz::sim::systems::ApplyLinkWrench" />
   <plugin filename="gz-sim-navsat-system" name="gz::sim::systems::NavSat" />
-  <plugin
-            filename="gz-sim-magnetometer-system"
-            name="gz::sim::systems::Magnetometer"
-        />
+  <plugin filename="gz-sim-magnetometer-system" name="gz::sim::systems::Magnetometer" />
   <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
     <render_engine>ogre2</render_engine>
   </plugin>
@@ -133,44 +115,9 @@
       <pose>-1.000000 -2.800000 0.000000 0 0 3.141592654</pose>
     </include>
     <include>
-      <uri>model://inventory_box_arduino</uri>
-      <name>A_level1_slot2</name>
-      <pose>-1.000000 -2.610000 1.000000 0 0 3.141592654</pose>
-    </include>
-    <include>
-      <uri>model://inventory_arduino</uri>
-      <name>A_level2_slot1</name>
-      <pose>-0.520000 -2.610000 1.750000 0 0 3.141592654</pose>
-    </include>
-    <include>
-      <uri>model://inventory_duck</uri>
-      <name>A_level2_slot2</name>
-      <pose>-1.000000 -2.610000 1.750000 0 0 3.141592654</pose>
-    </include>
-    <include>
-      <uri>model://inventory_pi</uri>
-      <name>A_level2_slot3</name>
-      <pose>-1.480000 -2.610000 1.750000 0 0 3.141592654</pose>
-    </include>
-    <include>
       <uri>model://inventory_rack</uri>
       <name>rack_B</name>
       <pose>2.000000 -2.800000 0.000000 0 0 3.141592654</pose>
-    </include>
-    <include>
-      <uri>model://inventory_box_pi</uri>
-      <name>B_level2_slot2</name>
-      <pose>2.000000 -2.610000 1.750000 0 0 3.141592654</pose>
-    </include>
-    <include>
-      <uri>model://inventory_arduino</uri>
-      <name>B_level3_slot1</name>
-      <pose>2.480000 -2.610000 2.500000 0 0 3.141592654</pose>
-    </include>
-    <include>
-      <uri>model://inventory_duck</uri>
-      <name>B_level3_slot3</name>
-      <pose>1.520000 -2.610000 2.500000 0 0 3.141592654</pose>
     </include>
     <include>
       <uri>model://inventory_rack</uri>
@@ -178,34 +125,74 @@
       <pose>2.000000 3.800000 0.000000 0 0 0.000000000</pose>
     </include>
     <include>
-      <uri>model://inventory_pi</uri>
-      <name>C_level1_slot1</name>
-      <pose>1.520000 3.610000 1.000000 0 0 0.000000000</pose>
-    </include>
-    <include>
-      <uri>model://inventory_duck</uri>
-      <name>C_level1_slot3</name>
-      <pose>2.480000 3.610000 1.000000 0 0 0.000000000</pose>
-    </include>
-    <include>
-      <uri>model://inventory_box_duck</uri>
-      <name>C_level3_slot2</name>
-      <pose>2.000000 3.610000 2.500000 0 0 0.000000000</pose>
-    </include>
-    <include>
       <uri>model://inventory_rack</uri>
       <name>rack_D</name>
       <pose>-1.000000 3.800000 0.000000 0 0 0.000000000</pose>
     </include>
     <include>
-      <uri>model://inventory_pi</uri>
-      <name>D_level1_slot2</name>
-      <pose>-1.000000 3.610000 1.000000 0 0 0.000000000</pose>
+      <name>alabuga_inventory_C_1_1</name>
+      <uri>model://inventory_box_duck</uri>
+      <pose relative_to="rack_C">-0.48 -0.19 2.50 0 0 0</pose>
     </include>
     <include>
-      <uri>model://inventory_box_arduino</uri>
-      <name>D_level2_slot2</name>
-      <pose>-1.000000 3.610000 1.750000 0 0 0.000000000</pose>
+      <name>alabuga_inventory_C_3_3</name>
+      <uri>model://basketball</uri>
+      <pose relative_to="rack_C">0.48 -0.19 1.00 0 0 0</pose>
+    </include>
+    <include>
+      <name>alabuga_inventory_B_1_3</name>
+      <uri>model://raspberry_pi</uri>
+      <pose relative_to="rack_B">0.48 -0.19 2.50 0 0 0</pose>
+    </include>
+    <include>
+      <name>alabuga_inventory_B_2_3</name>
+      <uri>model://yellow_duck</uri>
+      <pose relative_to="rack_B">0.48 -0.19 1.75 0 0 0</pose>
+    </include>
+    <include>
+      <name>alabuga_inventory_B_3_3</name>
+      <uri>model://inventory_box_pi</uri>
+      <pose relative_to="rack_B">0.48 -0.19 1.00 0 0 0</pose>
+    </include>
+    <include>
+      <name>alabuga_inventory_A_1_1</name>
+      <uri>model://inventory_box_duck</uri>
+      <pose relative_to="rack_A">-0.48 -0.19 2.50 0 0 0</pose>
+    </include>
+    <include>
+      <name>alabuga_inventory_A_1_3</name>
+      <uri>model://milk_bottle</uri>
+      <pose relative_to="rack_A">0.48 -0.19 2.50 0 0 0</pose>
+    </include>
+    <include>
+      <name>alabuga_inventory_A_2_1</name>
+      <uri>model://yellow_duck</uri>
+      <pose relative_to="rack_A">-0.48 -0.19 1.75 0 0 0</pose>
+    </include>
+    <include>
+      <name>alabuga_inventory_A_2_3</name>
+      <uri>model://mug</uri>
+      <pose relative_to="rack_A">0.48 -0.19 1.75 0 0 0</pose>
+    </include>
+    <include>
+      <name>alabuga_inventory_D_1_2</name>
+      <uri>model://kettle</uri>
+      <pose relative_to="rack_D">0.00 -0.19 2.50 0 0 0</pose>
+    </include>
+    <include>
+      <name>alabuga_inventory_D_2_1</name>
+      <uri>model://inventory_box_pi</uri>
+      <pose relative_to="rack_D">-0.48 -0.19 1.75 0 0 0</pose>
+    </include>
+    <include>
+      <name>alabuga_inventory_D_2_2</name>
+      <uri>model://klever_5</uri>
+      <pose relative_to="rack_D">0.00 -0.19 1.75 0 0 0</pose>
+    </include>
+    <include>
+      <name>alabuga_inventory_D_2_3</name>
+      <uri>model://mug</uri>
+      <pose relative_to="rack_D">0.48 -0.19 1.75 0 0 0</pose>
     </include>
   </world>
 </sdf>

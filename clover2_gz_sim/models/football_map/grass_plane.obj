@@ -1,0 +1,16 @@
+# Matches the grass footprint and UV tiling of football_map.glb at model scale.
+# Counterclockwise winding viewed from +Y gives the plane one upward face.
+mtllib grass.mtl
+o grass_plane
+v -64.573225 0 64.573225
+v 64.573225 0 64.573225
+v -64.573225 0 -64.573225
+v 64.573225 0 -64.573225
+vt -57.589645 -57.589645
+vt 58.589645 -57.589645
+vt -57.589645 58.589645
+vt 58.589645 58.589645
+vn 0 1 0
+usemtl grass
+f 1/1/1 2/2/1 4/4/1
+f 1/1/1 4/4/1 3/3/1

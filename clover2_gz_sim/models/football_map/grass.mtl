@@ -1,0 +1,7 @@
+# Diffuse map copied from the Grass001_2K_Color image in football_map.glb.
+newmtl grass
+Ka 0.4 0.4 0.4
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd grass.jpg

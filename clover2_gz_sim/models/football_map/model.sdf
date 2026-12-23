@@ -25,6 +25,17 @@
             </mesh>
           </geometry>
         </visual>
+        <visual name='grass_underlay'>
+          <!-- The Y-up plane reuses the GLB grass texture as a diffuse map.
+               Its offset keeps the original GLB surfaces visible in Ogre 2. -->
+          <pose>0 -0.01 0 0 0 0</pose>
+          <cast_shadows>false</cast_shadows>
+          <geometry>
+            <mesh>
+              <uri>model://football_map/grass_plane.obj</uri>
+            </mesh>
+          </geometry>
+        </visual>
         <self_collide>0</self_collide>
         <enable_wind>0</enable_wind>
         <kinematic>0</kinematic>

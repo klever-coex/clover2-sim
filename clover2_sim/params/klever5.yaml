@@ -97,3 +97,7 @@
         frame_id: "main_camera_link"
         orientation: "PITCH_270"
         field_of_view: 0.0
+
+/**/display:
+  ros__parameters:
+    driver: "mock"
